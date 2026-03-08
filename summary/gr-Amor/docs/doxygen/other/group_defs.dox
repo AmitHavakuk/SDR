@@ -1,0 +1,6 @@
+/*!
+ * \defgroup block GNU Radio AMOR C++ Signal Processing Blocks
+ * \brief All C++ blocks that can be used from the AMOR GNU Radio
+ *        module are listed here or in the subcategories below.
+ *
+ */

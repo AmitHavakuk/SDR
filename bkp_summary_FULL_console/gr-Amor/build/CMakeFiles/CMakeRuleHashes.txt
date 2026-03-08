@@ -1,0 +1,6 @@
+# Hashes of file build rules.
+a3a74f1161b2c48ea04614267a7fb78e CMakeFiles/uninstall
+85ac65f9e4d6d88f263191c0b1081c69 python/Amor/CMakeFiles/copy_module_for_tests
+a86b2922f7f7e32e91ca68a2821504cd python/Amor/CMakeFiles/pygen_python_Amor_9063730bcf7e2a5059131296e875af44
+b95ec2510703c149a694ffeddf093ff1 python/Amor/__init__.pyc
+f2a8b6edeb7f3f20509b0102d5b6bbd8 python/Amor/__init__.pyo

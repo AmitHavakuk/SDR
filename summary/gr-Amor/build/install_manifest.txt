@@ -1,0 +1,13 @@
+/usr/local/lib/cmake/gnuradio-Amor/gnuradio-AmorConfig.cmake
+/usr/local/include/gnuradio/Amor/api.h
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/__init__.py
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/Data2Bits.py
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/Bits2Data.py
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/__init__.pyc
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/Data2Bits.pyc
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/Bits2Data.pyc
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/__init__.pyo
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/Data2Bits.pyo
+/usr/local/lib/python3.12/dist-packages/gnuradio/Amor/Bits2Data.pyo
+/usr/local/share/gnuradio/grc/blocks/Amor_Data2Bits.block.yml
+/usr/local/share/gnuradio/grc/blocks/Amor_Bits2Data.block.yml
